@@ -3631,7 +3631,6 @@ HAL_StatusTypeDef HAL_InitTick(uint32_t TickPriority)
  8001e34:	2b00      	cmp	r3, #0
  8001e36:	d11b      	bne.n	8001e70 <HAL_InitTick+0xb8>
   {
-
     /* Start the TIM time Base generation in interrupt mode */
     status = HAL_TIM_Base_Start_IT(&htim6);
  8001e38:	4812      	ldr	r0, [pc, #72]	@ (8001e84 <HAL_InitTick+0xcc>)
@@ -4462,9 +4461,9 @@ void MX_TIM1_Init(void)
  80021a6:	4b52      	ldr	r3, [pc, #328]	@ (80022f0 <MX_TIM1_Init+0x190>)
  80021a8:	2203      	movs	r2, #3
  80021aa:	605a      	str	r2, [r3, #4]
-  htim1.Init.CounterMode = TIM_COUNTERMODE_UP;
+  htim1.Init.CounterMode = TIM_COUNTERMODE_CENTERALIGNED1;
  80021ac:	4b50      	ldr	r3, [pc, #320]	@ (80022f0 <MX_TIM1_Init+0x190>)
- 80021ae:	2200      	movs	r2, #0
+ 80021ae:	2220      	movs	r2, #32
  80021b0:	609a      	str	r2, [r3, #8]
   htim1.Init.Period = 999;
  80021b2:	4b4f      	ldr	r3, [pc, #316]	@ (80022f0 <MX_TIM1_Init+0x190>)
