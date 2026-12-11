@@ -3,13 +3,12 @@
 #include "acquisition/analog.h"
 #include "user_interface/shell.h"
 #include "control/motor.h"
+#include "control/courant.h"
 #include "adc.h"
 #include "main.h"
 #include "tim.h"
 
-#define DIV_FREQ 400;
 h_analoginput_t h_analogInput1;
-uint32_t idx_div = 0;
 float I_u = 0;
 
 HAL_StatusTypeDef analogInputInit(h_analoginput_t *analogInput, ADC_HandleTypeDef* hadc, int nb_channels){
@@ -35,15 +34,17 @@ HAL_StatusTypeDef analogInputPrint(h_analoginput_t *analogInput)
 }
 
 void HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef *hadc){
-	I_u = h_analogInput1.values[3];
+	if(hadc->Instance != ADC2) return;
+
+	analogInputPrint(&h_analogInput1);
+
+	I_u = h_analogInput1.values[CURRENT_ADC_INDEX];
 	if(I_u < 0) I_u = -I_u;
-	//if(I_u > 10) printf("Warning !\r\n");
+
+	currentUpdate(&h_current1, h_analogInput1.values[CURRENT_ADC_INDEX]);
+
 	if(I_u > 20){
 		printf("Error !\r");
 		motorStop(&h_motor1);
-	}
-	idx_div = (idx_div+1)%DIV_FREQ;
-	if(idx_div==0) {
-		analogInputPrint(&h_analogInput1);
 	}
 }
