@@ -52,7 +52,7 @@ void FSM_Update(h_control_t *hctrl){
 			currentState = STATE_LOOP_CLOSED;
 
 		} else{
-			currentState = LOOP_UNDEFINED;
+			currentState = STATE_IDLE;
 
 		}
 		// Set ouputs
@@ -73,7 +73,7 @@ void FSM_Update(h_control_t *hctrl){
 			currentState = STATE_LOOP_CLOSED;
 
 		} else{
-			currentState = LOOP_UNDEFINED;
+			currentState = STATE_IDLE;
 
 		}
 		// Set ouputs
@@ -107,7 +107,7 @@ void FSM_Update(h_control_t *hctrl){
 			}
 
 		} else{
-			currentState = LOOP_UNDEFINED;
+			currentState = STATE_IDLE;
 
 		}
 
@@ -140,7 +140,7 @@ void FSM_Update(h_control_t *hctrl){
 			}
 
 		} else{
-			currentState = LOOP_UNDEFINED;
+			currentState = STATE_IDLE;
 
 		}
 

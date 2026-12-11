@@ -1,0 +1,13 @@
+../Core/Src/control/motor.c:14:19:motorInit	1
+../Core/Src/control/motor.c:47:19:motorSetSpeed	3
+../Core/Src/control/motor.c:62:19:motorSetDutyCycle	3
+../Core/Src/control/motor.c:74:19:motorUpdate	8
+../Core/Src/control/motor.c:105:19:motorStart	1
+../Core/Src/control/motor.c:127:19:motorStop	1
+../Core/Src/control/motor.c:144:19:motorPrint	1
+../Core/Src/control/motor.c:153:5:motorShellSetDuty	4
+../Core/Src/control/motor.c:163:5:motorShellSetRPM	4
+../Core/Src/control/motor.c:173:5:motorShellSetCCR	4
+../Core/Src/control/motor.c:198:5:motorShellStart	3
+../Core/Src/control/motor.c:213:5:motorShellStop	2
+../Core/Src/control/motor.c:225:5:motorShellSpeed	4
