@@ -1,4 +1,5 @@
 # TP Actionneurs et Automatique Appliquée
+<img width="359" height="239" alt="image" src="https://github.com/user-attachments/assets/e7baa781-a086-4abe-9e77-197efbec964d" />
 
 <<<<<<< Asserv_Courant
 => Monsieur Shell v0.2.2 without FreeRTOS <=
@@ -89,3 +90,12 @@ Enfin la commande et le contrôle du moteur se fait à partir d'un shell, d'où 
 2A@ASSERV-TP:/setControlPwmEnable
 
 2A@ASSERV-TP:/setControlTarget 500
+
+
+
+<img width="623" height="694" alt="image" src="https://github.com/user-attachments/assets/617461ba-4882-48ae-84ad-34b69ccd6cea" />
+
+<img width="624" height="212" alt="image" src="https://github.com/user-attachments/assets/98434a70-e682-4e35-b4d7-68d0e880c185" />
+
+
+
