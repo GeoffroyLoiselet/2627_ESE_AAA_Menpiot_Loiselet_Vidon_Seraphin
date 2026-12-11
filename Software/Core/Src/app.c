@@ -155,5 +155,11 @@ void loop(){
 	if(loop_number%100 == 0){
 
 	}
+	/*
+	//see speed every 10ms
+	if (h_control1.loop_status == LOOP_OPENED && h_control1.target != 0) {
+	    printf("%.1f\r\n", encoderGetSpeed(&h_encoder1));
+	}
+	*/
 
 }

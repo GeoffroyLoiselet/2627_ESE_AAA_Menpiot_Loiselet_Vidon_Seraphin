@@ -19,8 +19,8 @@
 #include "control/motor.h"
 #include "user_interface/shell.h"
 
-/* TIM1 center-aligned: 160 MHz / (PSC+1 = 4) / (2*(ARR+1 = 1000)) = 20 kHz */
-#define CURRENT_LOOP_TS          (1.0f/20000.0f)
+/* TIM1: 160 MHz / (PSC+1 = 4) / (ARR+1 = 1000) = 40 kHz, ADC triggered by TIM1 TRGO */
+#define CURRENT_LOOP_TS          (1.0f/40000.0f)
 #define CURRENT_ADC_INDEX        3        /* rank 4 in the ADC scan = U_I */
 #define CURRENT_HARD_LIMIT_A     20.0f    /* absolute protection, always active */
 
