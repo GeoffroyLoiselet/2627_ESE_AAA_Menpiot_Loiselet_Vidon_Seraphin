@@ -1,4 +1,5 @@
 # TP Actionneurs et Automatique Appliquée
+<img width="359" height="239" alt="image" src="https://github.com/user-attachments/assets/e7baa781-a086-4abe-9e77-197efbec964d" />
 
 <<<<<<< Asserv_Courant
 => Monsieur Shell v0.2.2 without FreeRTOS <=
