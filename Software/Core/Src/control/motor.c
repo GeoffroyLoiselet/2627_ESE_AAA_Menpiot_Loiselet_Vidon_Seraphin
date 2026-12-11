@@ -79,6 +79,9 @@ HAL_StatusTypeDef motorUpdate(h_motor_t *motor){
 	if(motor->ccr_target > ARR - 10) motor->ccr_target = ARR - 10;
 	if(motor->ccr_target < 10) motor->ccr_target = 10;
 
+	if (h_control1.loop_status == LOOP_CLOSED){
+			motor->ccr = motor->ccr_target;
+	}
 	if(motor->ccr < motor->ccr_target){
 		if(motor->ccr_target - motor->ccr > PWM_RAMP_STEP)
 			motor->ccr += PWM_RAMP_STEP;
@@ -195,12 +198,14 @@ int motorShellSetCCR(h_shell_t* h_shell, int argc, char** argv){
 int motorShellStart(h_shell_t* h_shell, int argc, char** argv){
 	if(argc != 1) return 1;
 
-	h_control1.loop_status = LOOP_OPENED;
+	if(h_control1.loop_status == LOOP_UNDEFINED){
+		h_control1.loop_status = LOOP_OPENED;
+	}
 	h_control1.pwm_status = PWM_ENABLED;
 	h_control1.target = 0;
 
 	motorStart(&h_motor1);
-	printf("PWM startees a 50%%\r\n");
+	printf("PWM demarrees a 50%% (vitesse nulle)\r\n");
 
 	return 0;
 }

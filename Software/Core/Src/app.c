@@ -92,7 +92,7 @@ void init_device(void){
     analogInputInit(&h_analogInput1, &hadc2, 6);
 
 	// INIT ENCODER
-	encoderInit(&h_encoder1, &htim8, -2.9296875, 0.01); // -1*(60*100)/(1024*2), -1 : inv A et B, 60 sec / min, 100Hz, 1024 tic / turn, 2 count / tic, 0.01 ms
+	encoderInit(&h_encoder1, &htim8, 2.9296875, 0.01); // -1*(60*100)/(1024*2), -1 : inv A et B, 60 sec / min, 100Hz, 1024 tic / turn, 2 count / tic, 0.01 ms
 
 	// MOTOR INIT
 	motorInit(&h_motor1, &htim1, TIM_CHANNEL_1 | TIM_CHANNEL_2, 1, 24, 1500); // K, Vmax, speed_max
