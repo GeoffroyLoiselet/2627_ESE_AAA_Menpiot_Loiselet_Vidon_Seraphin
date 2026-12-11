@@ -31,6 +31,7 @@ HAL_StatusTypeDef motorInit(h_motor_t *motor,
 		shellAdd(&hshell1, "setMotorRPM", motorShellSetRPM, "Set instant RPM Target");
 		shellAdd(&hshell1, "setMotorStart", motorShellStart, "Start PWM");
 		shellAdd(&hshell1, "setMotorStop", motorShellStop, "Stop PWM");
+		shellAdd(&hshell1, "speed", motorShellSpeed, "Set speed XXXX/PWM_MAX with ramp");
 		shellAdd(&hshell1, "SET_CCR", motorShellSetCCR, "Set CCR");
 
 	return HAL_OK;
