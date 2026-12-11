@@ -76,7 +76,7 @@ void init_device(void){
 	// 50mV/A
 	// Offset : 2.46V
 	h_analogInput1.gain[3] = 20;
-	h_analogInput1.offset[3] = 2.483;
+	h_analogInput1.offset[3] = 2.440;
 	h_analogInput1.unit[3] = 'I';
 	h_analogInput1.channel[3] = 'U';
 
